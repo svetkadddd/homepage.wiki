@@ -1,4 +1,4 @@
-# Level 1 GitHub
+# GitHub Level 1
 ***
 
 ### Git Glossary 

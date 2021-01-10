@@ -1,4 +1,4 @@
-Welcome to the homepage wiki!
+##### Welcome to the homepage wiki!
 1. Get to the 🚁 Internet! Learn the GitHub platform while you're at it.
 2. Researching and planning.
 3. Learning git.

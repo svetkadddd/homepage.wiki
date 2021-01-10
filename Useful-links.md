@@ -26,3 +26,8 @@ https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-git
 
 ## GitHub with `master`
 https://habr.com/ru/news/t/506876/
+
+# Master issues and project management. Level 2
+***
+## Milestones, Labels, and Assignees 
+https://guides.github.com/features/issues/

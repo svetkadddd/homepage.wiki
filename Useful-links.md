@@ -31,3 +31,21 @@ https://habr.com/ru/news/t/506876/
 ***
 ## Milestones, Labels, and Assignees 
 https://guides.github.com/features/issues/
+
+# Learning `git` Level 3
+***
+## Git commands
+https://guides.github.com/introduction/git-handbook/#basic-git
+
+## Git Reference Manual
+https://git-scm.com/docs
+
+## pathspec
+https://git-scm.com/docs/gitglossary#Documentation/gitglossary.txt-aiddefpathspecapathspec
+
+## Switching remote URLs from HTTPS to SSH
+https://docs.github.com/en/free-pro-team@latest/github/using-git/changing-a-remotes-url#switching-remote-urls-from-https-to-ssh
+
+## Which remote URL should I use?
+https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use
+

@@ -49,3 +49,16 @@ https://docs.github.com/en/free-pro-team@latest/github/using-git/changing-a-remo
 ## Which remote URL should I use?
 https://docs.github.com/en/free-pro-team@latest/github/using-git/which-remote-url-should-i-use
 
+# Putting the website together Level 4
+***
+## Gitflow Workflow
+https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
+## Icons
+https://fontawesome.com/icons?d=gallery
+
+## Automated tool for improving the quality of web pages 
+https://developers.google.com/web/tools/lighthouse/
+
+## How HTML, CSS, and a bit of JavaScript were used to create a web page with a résumé in it
+https://github.com/volodymyr-kushnir/volodymyrkushnir.com/wiki/Résumé

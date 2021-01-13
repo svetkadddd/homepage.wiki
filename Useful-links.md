@@ -62,3 +62,9 @@ https://developers.google.com/web/tools/lighthouse/
 
 ## How HTML, CSS, and a bit of JavaScript were used to create a web page with a résumé in it
 https://github.com/volodymyr-kushnir/volodymyrkushnir.com/wiki/Résumé
+
+## HTML validation
+https://html5.validator.nu/
+
+## CSS validation 
+https://stylelint.io/
